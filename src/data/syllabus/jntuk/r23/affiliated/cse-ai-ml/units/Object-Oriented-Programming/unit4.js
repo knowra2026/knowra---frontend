@@ -1,0 +1,43 @@
+export default {
+  unit: 4,
+  title: "Packages, Java Library, Exception Handling, and Java I/O",
+  pdf: "https://drive.google.com/file/d/1nPQDcCqIdXPiaug20VCLNAVCmwwrhzgm/view?usp=sharing",
+  topics: [
+    { title: "Introduction to Packages", video: "https://www.youtube.com/embed/7ZfY3JxN9E4" },
+    { title: "Defining Package", video: "https://www.youtube.com/embed/Q6YyN5ZxM9E" },
+    { title: "Importing Packages and Classes into Programs", video: "https://www.youtube.com/embed/2QnZ9yYxF8M" },
+    { title: "Path and Class Path", video: "https://www.youtube.com/embed/6MZx9QYyF8E" },
+    { title: "Access Control", video: "https://www.youtube.com/embed/uiyhWv-AKxM" },
+    { title: "Packages in Java SE", video: "https://www.youtube.com/embed/7xQY9MZyF8E" },
+    { title: "java.lang Package and its Classes", video: "https://www.youtube.com/embed/pTB0EiLXUC8" },
+    { title: "Class Object", video: "https://www.youtube.com/embed/0yCoiMXUZgE" },
+    { title: "Enumeration", video: "https://www.youtube.com/embed/8qCcSEclMnc" },
+    { title: "Math Class", video: "https://www.youtube.com/embed/vQ60qg1u9c4" },
+    { title: "Wrapper Classes", video: "https://www.youtube.com/embed/jhDkXSZZsDM" },
+    { title: "Auto-boxing and Auto-unboxing", video: "https://www.youtube.com/embed/8qCcSEclMnc" },
+    { title: "Java Utility Classes and Interfaces", video: "https://www.youtube.com/embed/pTB0EiLXUC8" },
+    { title: "Formatter Class", video: "https://www.youtube.com/embed/7xQY9MZyF8E" },
+    { title: "Random Class", video: "https://www.youtube.com/embed/vQ60qg1u9c4" },
+    { title: "Time Package", video: "https://www.youtube.com/embed/0yCoiMXUZgE" },
+    { title: "Instant Class (java.time.Instant)", video: "https://www.youtube.com/embed/8qCcSEclMnc" },
+    { title: "Formatting for Date and Time in Java", video: "https://www.youtube.com/embed/jhDkXSZZsDM" },
+    { title: "Temporal Adjusters Class", video: "https://www.youtube.com/embed/pTB0EiLXUC8" },
+
+    { title: "Introduction to Exception Handling", video: "https://www.youtube.com/embed/f-Gl0wNaJ1I" },
+    { title: "Hierarchy of Standard Exception Classes", video: "https://www.youtube.com/embed/KkZxQUVKSvE" },
+    { title: "Keywords throws and throw", video: "https://www.youtube.com/embed/iy02Zs1LFMA" },
+    { title: "try, catch and finally Blocks", video: "https://www.youtube.com/embed/LdBNmL1b0Dk" },
+    { title: "Multiple Catch Clauses", video: "https://www.youtube.com/embed/8qCcSEclMnc" },
+    { title: "Throwable Class", video: "https://www.youtube.com/embed/f-Gl0wNaJ1I" },
+    { title: "Checked Exceptions", video: "https://www.youtube.com/embed/KkZxQUVKSvE" },
+    { title: "Unchecked Exceptions", video: "https://www.youtube.com/embed/iy02Zs1LFMA" },
+
+    { title: "Java I/O API", video: "https://www.youtube.com/embed/LdBNmL1b0Dk" },
+    { title: "Standard I/O Streams", video: "https://www.youtube.com/embed/8qCcSEclMnc" },
+    { title: "Types of Streams", video: "https://www.youtube.com/embed/f-Gl0wNaJ1I" },
+    { title: "Byte Streams", video: "https://www.youtube.com/embed/KkZxQUVKSvE" },
+    { title: "Character Streams", video: "https://www.youtube.com/embed/iy02Zs1LFMA" },
+    { title: "Scanner Class", video: "https://www.youtube.com/embed/LdBNmL1b0Dk" },
+    { title: "Files in Java", video: "https://www.youtube.com/embed/8qCcSEclMnc" }
+  ]
+};
